@@ -1,0 +1,12 @@
+.openai/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+.wrangler/
+node_modules/
+.DS_Store
